@@ -1,7 +1,5 @@
 # frozen_string_literal: true
 
-require 'English'
-
 lib = File.expand_path('lib', __dir__)
 $LOAD_PATH.unshift(lib) unless $LOAD_PATH.include?(lib)
 require 'ProtectedConstructor/version'
@@ -18,11 +16,16 @@ Gem::Specification.new do |spec|
   spec.homepage      = 'https://github.com/gangelo/ProtectedConstructor'
   spec.license       = 'MIT'
 
-  spec.required_ruby_version = Gem::Requirement.new('>= 3.2', '< 4.0')
+  spec.required_ruby_version = Gem::Requirement.new('>= 3.3', '< 4.1')
 
-  spec.files         = `git ls-files`.split($INPUT_RECORD_SEPARATOR)
-  spec.executables   = spec.files.grep(%r{^bin/}) { |f| File.basename(f) }
-  spec.test_files    = spec.files.grep(%r{^(test|spec|features)/})
+  spec.metadata = {
+    'source_code_uri' => spec.homepage,
+    'changelog_uri' => "#{spec.homepage}/blob/main/CHANGELOG.md",
+    'bug_tracker_uri' => "#{spec.homepage}/issues",
+    'rubygems_mfa_required' => 'true'
+  }
+
+  spec.files = Dir['lib/**/*.rb', 'README.md', 'CHANGELOG.md', 'LICENSE.txt'].sort
   spec.require_paths = ['lib']
   spec.post_install_message = <<~POST_INSTALL
     Thank you for installing ProtectedConstructor.

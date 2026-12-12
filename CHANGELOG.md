@@ -1,3 +1,17 @@
+### 5.0.0 (unreleased)
+
+* Breaking changes
+  * Require Ruby >= 3.3 and < 4.1; Ruby 3.2 is no longer supported.
+* Changes
+  * Use Ruby 4.0.10 for local development and test Ruby 3.3, 3.4, and 4.0 on
+    current Linux, macOS, and Windows runners.
+  * Update development dependencies, address dependency advisories, and remove SimpleCov.
+  * Add dependency auditing, API documentation validation, and package checks to CI.
+  * Restrict the gem to its library, README, changelog, and license; require RubyGems MFA.
+  * Expand visibility, inheritance, custom constructor, keyword, block, and error tests.
+  * Load test support relative to the spec directory so tests also run from other directories.
+  * Document compatibility, constructor limitations, development, and release procedures.
+
 ### 4.0.0 2025-07-10
 
 * Changes
