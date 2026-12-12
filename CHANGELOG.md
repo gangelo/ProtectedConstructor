@@ -1,4 +1,10 @@
-### 5.0.0 (unreleased)
+### 5.0.0 2026-12-12
+
+* Release
+  * Published [ProtectedConstructor 5.0.0](https://rubygems.org/gems/ProtectedConstructor/versions/5.0.0).
+  * Tagged [v5.0.0](https://github.com/gangelo/ProtectedConstructor/tree/v5.0.0) at commit
+    [53c171b583995863023623f6246bdd24c17f3414](https://github.com/gangelo/ProtectedConstructor/commit/53c171b583995863023623f6246bdd24c17f3414).
+  * Verified package SHA-256: `ce647683e288a241874ef70ec8c618a42b27117fc4fced02cbde99b6a708816b`.
 
 * Breaking changes
   * Require Ruby >= 3.3 and < 4.1; Ruby 3.2 is no longer supported.
